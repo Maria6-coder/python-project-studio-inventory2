@@ -1,0 +1,12 @@
+[
+  {
+    "category_id": 1,
+    "category_name": "Electronics",
+    "description": "Devices"
+  },
+  {
+    "category_id": 2,
+    "category_name": "Stationery",
+    "description": "Office items"
+  }
+]
