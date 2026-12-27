@@ -3,7 +3,7 @@
 # Inventory Management System
 
 <p align="center">
-  <a href="https://Maria7-devloper.github.io/python-project-studio-inventory/">
+  <a href="https://maria6-coder.github.io/python-project-studio-inventory2/">
     <img src="https://img.shields.io/badge/Live_Preview-Open_App-128a7e?style=for-the-badge" alt="Live Preview">
   </a>
 </p>
